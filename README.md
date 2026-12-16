@@ -1,5 +1,7 @@
 # JAM: Joint World-Action Modeling
 
+[Paper (arXiv 2612.00657)](https://arxiv.org/abs/2612.00657) · [Project page](https://lixuan27.github.io/JAM-project/)
+
 JAM is a pretraining framework for world-action models. A world stream, inherited from a pretrained video diffusion transformer, and an action stream are coupled at every paired layer by multi-stream joint attention: each stream keeps its own projections and residual state, and both read the keys and values of both streams. Text conditions both streams by cross-attention, and the current observation is a clean prefix. Future video latents, native actions, and 2D Motion Tracks are corrupted with independent noise levels and trained with flow matching, so one model supports joint sampling, action-only control, future-free control, and inverse dynamics.
 
 This repository contains the model, the training objective, all inference modes, offline evaluation, and CPU tests. Dataset preparation, data configurations, and checkpoints are not included; benchmark-specific closed-loop clients and low-rank adaptation for the real robot are not part of this release.
